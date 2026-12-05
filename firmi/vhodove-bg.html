@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Входове БГ — управление на сградата</title>
+<link rel="icon" href="../emblem.png">
+<style>
+:root { --ink:#1c2430; --muted:#5b6675; --line:#d9dee5; --navy:#2f4a68; --green:#1f6b3a; --warn:#7a2e12;
+        --ok-bg:rgba(31,107,58,.08); --bg:#fff; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; background:var(--bg); color:var(--ink);
+       font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 48px; }
+a { color: var(--navy); }
+.top { display:flex; align-items:center; gap:10px; color:var(--muted); font-size:14px;
+       padding-bottom:10px; border-bottom:1px solid var(--line); }
+.top img { width:32px; height:32px; }
+.top .r { margin-left:auto; white-space:nowrap; }
+h1 { font-size: 30px; line-height:1.15; margin: 22px 0 8px; letter-spacing:-.3px; }
+.lead { color:#3a4553; margin: 0 0 18px; }
+.sub { color:var(--muted); font-size:14px; margin: 0 0 12px; }
+.tags { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:16px; }
+.tag { font-size:12px; font-weight:700; letter-spacing:.4px; text-transform:uppercase; padding:4px 9px;
+       border-radius:4px; background:#e8eef5; color:var(--navy); }
+.tag.offer { background:var(--green); color:#fff; }
+table { width:100%; border-collapse:collapse; font-size:15px; }
+th { text-align:left; font-size:12px; text-transform:uppercase; letter-spacing:.4px; color:var(--muted);
+     font-weight:600; padding:0 10px 6px 0; border-bottom:2px solid var(--navy); vertical-align:bottom; }
+td { padding:10px 10px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+tr.ok td { background:var(--ok-bg); }
+td:first-child { padding-left:8px; }
+td.f a { font-weight:700; text-decoration:none; }
+td.f a:hover { text-decoration:underline; }
+td.n { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.now { display:block; font-size:12px; color:var(--warn); font-weight:600; }
+ul.notes { list-style:none; padding:0; margin:22px 0 0; }
+ul { padding-left: 0; list-style:none; margin:0; }
+li { position:relative; padding-left:16px; margin-bottom:8px; }
+li::before { content:""; position:absolute; left:2px; top:.62em; width:6px; height:6px; border-radius:50%; background:var(--navy); }
+.small li, .foot { font-size:14px; color:var(--muted); }
+.kpis { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin: 6px 0 22px; }
+.kpi { border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+.kpi .l { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.4px; }
+.kpi .v { font-size:24px; font-weight:700; margin-top:2px; font-variant-numeric:tabular-nums; }
+.kpi .n { font-size:13px; color:var(--muted); margin-top:2px; }
+h2 { font-size:13px; text-transform:uppercase; letter-spacing:.6px; color:var(--navy); margin: 0 0 10px;
+     padding-top:10px; border-top:2px solid var(--navy); }
+.block { margin-bottom: 22px; }
+.check h2 { color:var(--warn); border-top-color:var(--warn); }
+.check li::before { background:var(--warn); }
+.contacts { overflow-wrap:anywhere; }
+.back { display:inline-block; margin-top:14px; font-size:15px; text-decoration:none; }
+.others { margin-top:28px; padding-top:12px; border-top:1px solid var(--line); font-size:15px; }
+.others a { margin-right:14px; white-space:nowrap; }
+.foot { margin-top:28px; padding-top:10px; border-top:1px solid var(--line); }
+@media (max-width: 640px) {
+  h1 { font-size: 25px; }
+  .kpis { grid-template-columns: 1fr; }
+  table, thead, tbody, tr, td { display:block; }
+  thead { display:none; }
+  tr { border:1px solid var(--line); border-radius:8px; margin-bottom:12px; overflow:hidden; }
+  tr.ok td { background:var(--ok-bg); }
+  td { border:0; padding:4px 12px; }
+  td:first-child { padding-top:10px; }
+  td:last-child { padding-bottom:12px; }
+  td.n { white-space:normal; }
+  td[data-l]::before { content: attr(data-l) ": "; color:var(--muted); font-size:13px; }
+  td.f a { font-size:18px; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="top"><img src="../emblem.png" alt=""><span>ул. „Проф. Асен Златаров“ № 21, София</span><span class="r">02.12.2026</span></div><a class="back" href="../index.html">← Всички фирми</a><h1>Входове БГ</h1><p class="sub">„Входове БГ“ ЕООД · ЕИК 202208888 · регистър МРРБ № 126 · от 2010 г.</p><div class="tags"><span class="tag">Сега обслужва сградата</span><span class="tag offer">Получена оферта на 18.11.2026</span></div><div class="kpis"><div class="kpi"><div class="l">На обект месечно</div><div class="v">10 €</div></div><div class="kpi"><div class="l">Нашата сграда месечно*</div><div class="v">110 €</div></div><div class="kpi"><div class="l">Оценка в Google</div><div class="v">2,6 ★</div><div class="n">21 отзива, от тях 11 — една звезда</div></div></div><div class="block"><h2>С какво е добра</h2><ul><li>Вече обслужва сградата: при нея са касата, документите и клиентската система</li><li>На 18.11.2026 изпрати във Viber оферта и проект на договор за нашата сграда</li><li>Фонд „Ремонт и обновяване“ — по банкова сметка на сградата; изход — с писмено предизвестие 1 месец, без неустойка</li></ul></div><div class="block"><h2>Цени</h2><ul><li>По оферта 10 € на апартамент за 11 обекта (в кадастъра са 12 — да уточним) — 110 € месечно. Сега по протокола от ОС 2022 — 140 лв ≈ 71,58 €</li><li>Отделно: онлайн отчет 150 € и такса 45 € годишно, такса за електронно плащане; за година — 1 515 € (сметка), сега ≈ 859 €</li><li>Посещение на техник 40 €, спешно посещение 50 €, общо събрание 50 €; почистването — отделно</li></ul></div><div class="block check"><h2>Слаби места и какво да питаме</h2><ul><li>С 54 % по-скъпо от сегашната такса и над два пъти по-скъпо от офертата на „БГ Вход“ (48 € месечно)</li><li>Договор за 2 години с автоматично подновяване; без съгласуване фирмата харчи от касата до 120 € месечно</li><li>Сигнали — в работни дни 09:00–18:00, срок за реакция няма</li><li>Подписаният през 2022 г. договор още не е получен</li></ul></div><div class="block"><h2>Контакти</h2><div class="contacts"><a href="https://vhodove.bg" rel="noopener">vhodove.bg</a> · <a href="mailto:office@vhodove.bg">office@vhodove.bg</a> · 0877 722 076 · ж.к. Белите брези, ул. „Хайдушка гора“ 13</div></div><div class="others">Другите фирми: <a href="nashiyat-vhod.html">Нашият вход</a> <a href="bg-vhod.html">БГ Вход</a> <a href="top-vhod.html">Топ Вход</a> <a href="dommo.html">dommo</a></div><div class="foot">* По офертите на фирмите за 12 обекта (8 апартамента, 3 търговски обекта, 1 ателие). Сметка: при „Нашият вход“ — 12 × 5 €, при „Топ Вход“ на обект — 100 € / 12. Само управление — без почистване, ремонти и фонд „Ремонт и обновяване“.<br>Източници: сайтът на фирмата, регистърът на МРРБ по чл. 47б ЗУЕС и Google Maps, прочетени на 13.11.2026 (оценката на dommo — 23.11); офертите и отговорите — от писмата и Viber към 02.12.2026. Броят сгради е по думите на самите фирми.</div>
+</main>
+</body>
+</html>
